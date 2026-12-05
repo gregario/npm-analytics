@@ -1,5 +1,5 @@
 {
-  "last_discovered": "2026-12-04",
+  "last_discovered": "2026-12-05",
   "packages": [
     "warhammer-oracle",
     "brewers-almanack",
@@ -9,10 +9,10 @@
     "dnd-oracle",
     "tft-oracle",
     "godot-forge",
-    "mtg-oracle",
     "3dprint-oracle",
     "hearthstone-oracle",
     "onepiece-oracle",
+    "mtg-oracle",
     "the-rouge",
     "ai-coding-coach"
   ]
