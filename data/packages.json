@@ -3,8 +3,8 @@
   "packages": [
     "warhammer-oracle",
     "brewers-almanack",
-    "lego-oracle",
     "godot-forge",
+    "lego-oracle",
     "lorcana-oracle",
     "tft-oracle",
     "dnd-oracle",
