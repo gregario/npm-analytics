@@ -1,77 +1,70 @@
 {
   "date": "2026-09-15",
-  "_meta": {
-    "interpolated": true,
-    "reason": "npm_outage",
-    "detected": "2026-09-17",
-    "lastChecked": "2026-11-21",
-    "checkCount": 12
-  },
   "packages": {
     "warhammer-oracle": {
-      "downloads": 27,
-      "stars": 10,
-      "forks": 3
+      "downloads": 57,
+      "stars": 13,
+      "forks": 4
     },
     "brewers-almanack": {
-      "downloads": 91,
-      "stars": 2,
-      "forks": 1
-    },
-    "astronomy-oracle": {
-      "downloads": 7,
+      "downloads": 37,
       "stars": 3,
       "forks": 1
     },
     "lego-oracle": {
-      "downloads": 8,
-      "stars": 3,
-      "forks": 1
-    },
-    "lorcana-oracle": {
-      "downloads": 7,
-      "stars": 3,
-      "forks": 0
-    },
-    "dnd-oracle": {
-      "downloads": 93,
-      "stars": 6,
-      "forks": 1
-    },
-    "godot-forge": {
       "downloads": 12,
-      "stars": 8,
-      "forks": 3
-    },
-    "hearthstone-oracle": {
-      "downloads": 7,
-      "stars": 2,
-      "forks": 2
-    },
-    "tft-oracle": {
-      "downloads": 6,
-      "stars": 1,
-      "forks": 0
-    },
-    "mtg-oracle": {
-      "downloads": 6,
       "stars": 4,
       "forks": 1
     },
-    "3dprint-oracle": {
+    "lorcana-oracle": {
+      "downloads": 9,
+      "stars": 4,
+      "forks": 0
+    },
+    "godot-forge": {
+      "downloads": 7,
+      "stars": 9,
+      "forks": 4
+    },
+    "tft-oracle": {
       "downloads": 9,
       "stars": 1,
       "forks": 1
     },
-    "onepiece-oracle": {
-      "downloads": 6,
-      "stars": 2,
+    "dnd-oracle": {
+      "downloads": 27,
+      "stars": 8,
       "forks": 1
     },
+    "mtg-oracle": {
+      "downloads": 9,
+      "stars": 6,
+      "forks": 2
+    },
+    "astronomy-oracle": {
+      "downloads": 16,
+      "stars": 3,
+      "forks": 1
+    },
+    "hearthstone-oracle": {
+      "downloads": 8,
+      "stars": 2,
+      "forks": 2
+    },
     "the-rouge": {
-      "downloads": 3,
+      "downloads": 11,
       "stars": 7,
       "forks": 0
+    },
+    "3dprint-oracle": {
+      "downloads": 11,
+      "stars": 3,
+      "forks": 2
+    },
+    "onepiece-oracle": {
+      "downloads": 7,
+      "stars": 2,
+      "forks": 1
     },
     "ai-coding-coach": {
       "downloads": 0,
