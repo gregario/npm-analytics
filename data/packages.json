@@ -1,14 +1,14 @@
 {
-  "last_discovered": "2026-12-31",
+  "last_discovered": "2027-01-01",
   "packages": [
     "warhammer-oracle",
     "brewers-almanack",
     "lego-oracle",
-    "godot-forge",
     "dnd-oracle",
     "lorcana-oracle",
-    "astronomy-oracle",
+    "godot-forge",
     "mtg-oracle",
+    "astronomy-oracle",
     "tft-oracle",
     "hearthstone-oracle",
     "the-rouge",

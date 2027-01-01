@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "packages": {
+    "warhammer-oracle": {
+      "downloads": 34,
+      "stars": 15,
+      "forks": 4
+    },
+    "brewers-almanack": {
+      "downloads": 23,
+      "stars": 3,
+      "forks": 1
+    },
+    "lego-oracle": {
+      "downloads": 75,
+      "stars": 4,
+      "forks": 1
+    },
+    "dnd-oracle": {
+      "downloads": 32,
+      "stars": 8,
+      "forks": 1
+    },
+    "lorcana-oracle": {
+      "downloads": 36,
+      "stars": 4,
+      "forks": 0
+    },
+    "godot-forge": {
+      "downloads": 31,
+      "stars": 9,
+      "forks": 4
+    },
+    "mtg-oracle": {
+      "downloads": 46,
+      "stars": 6,
+      "forks": 2
+    },
+    "astronomy-oracle": {
+      "downloads": 15,
+      "stars": 3,
+      "forks": 1
+    },
+    "tft-oracle": {
+      "downloads": 14,
+      "stars": 1,
+      "forks": 1
+    },
+    "hearthstone-oracle": {
+      "downloads": 10,
+      "stars": 2,
+      "forks": 2
+    },
+    "the-rouge": {
+      "downloads": 7,
+      "stars": 7,
+      "forks": 0
+    },
+    "3dprint-oracle": {
+      "downloads": 17,
+      "stars": 3,
+      "forks": 2
+    },
+    "onepiece-oracle": {
+      "downloads": 21,
+      "stars": 2,
+      "forks": 1
+    },
+    "ai-coding-coach": {
+      "downloads": 0,
+      "stars": 0,
+      "forks": 0
+    }
+  }
+}
